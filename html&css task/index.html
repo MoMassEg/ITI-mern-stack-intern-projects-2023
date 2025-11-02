@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Page Layout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#birthday">Birthday</a>
+        <a href="#contact">Contact Us</a>
+        <a href="#countries">Countries to Visit</a>
+        <a href="#cv">CV</a>
+    </nav>
+
+    <div id="home" class="content">
+        <div class="home-text">
+            <h1>Welcome to Home Page</h1>
+            <p>I am a skilled programmer experienced in various technologies, adept at problem-solving, and committed to continuous learning in the tech industry.</p>
+        </div>
+        <img src="home.png" alt="home page">
+    </div>
+
+    <div id="hobbies" class="content hobbies">
+        <h1>My Hobbies</h1>
+        <div class="cont">
+        <div class="card">
+            <img src="sports.png" alt="Hobby 1">
+            <div class="container">
+              <h4><b>sports</b></h4>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="movies.jpg" alt="Hobby 2">
+            <div class="container">
+              <h4><b>Movies</b></h4>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="books.webp" alt="Hobby 3">
+            <div class="container">
+              <h4><b>books</b></h4>
+            </div>
+          </div>
+        </div>
+
+    </div>
+
+    <div id="birthday" class="content birthday">
+        <h1>Happy Birthday!</h1>
+        <img src="happy-birthday.jpg" alt="Birthday">
+        <div class="textarea-container">
+            <textarea placeholder="Write a kind message"></textarea>
+            <button onclick="location.href='#thank'">Submit</button>
+        </div>
+    </div>
+
+    <div id="thank" class="content thank">
+        <h1>Thank You!</h1>
+        <p>Thank you for your kind message.</p>
+    </div>
+
+    <div id="contact" class="content contact">
+        <h1>Contact Us</h1>
+        <form class="contact-form">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name"><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email"><br>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message"></textarea><br>
+            <button type="submit">Submit</button>
+        </form>
+        <p>Follow us on social media:</p>
+        <img src="Facebook_icon.svg" alt="Social Media 1">
+        <img src="WhatsApp_icon.png.webp" alt="Social Media 2">
+    </div>
+
+    <div id="countries" class="content">
+        <h1>Countries I Wish to Visit</h1>
+        <div class="slider">
+            <div class="slides">
+                <div class="slide">
+                    <div class="caption">Japan</div>
+                    <img src="jp.jpeg" alt="Japan">
+                </div>
+                <div class="slide">
+                    <div class="caption">Canada</div>
+                    <img src="ca.jpg" alt="France">
+                </div>
+                <div class="slide">
+                    <div class="caption">USA</div>
+                    <img src="usa.avif" alt="Italy">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="cv" class="content">
+        <h1>My CV</h1>
+        <object class="pdf" 
+        data=
+"mohamed Shaaban Amer CV.pdf"
+        width="800"
+        height="500">
+</object></div>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iteration Examples</title>
+</head>
+<body>
+    <script>
+        (function() {
+            const arr = [6,4,3,2,25,6,7,5,4,3];
+            //use for in
+            for (let index in arr) {
+                console.log(`Index: ${index}, Value: ${arr[index]}`);
+            }
+            //use for of
+            for (let value of arr) {
+                console.log(`Value: ${value}`);
+            }
+            //use for each
+            arr.forEach((value, index) => {
+                console.log(`Index: ${index}, Value: ${value}`);
+            });
+        })();
+    </script>
+</body>
+</html>

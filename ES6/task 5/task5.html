@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> </title>
+</head>
+<body>
+    <script>
+        class Student {
+            constructor(name, university, faculty, finalGrade) {
+                this.name = name;
+                this.university = university;
+                this.faculty = faculty;
+                this.finalGrade = finalGrade;
+            }
+
+            displayInfo() {
+                console.log(`${this.name} is a student in faculty of ${this.faculty} in university ${this.university}`);
+            }
+        }
+
+        const st = new Student('mohamed shaban', 'EJUST', 'Computer Science', 95);
+
+        st.displayInfo();
+    </script>
+</body>
+</html>

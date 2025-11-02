@@ -1,0 +1,257 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+nav {
+    background-color: rgb(38, 174, 243);
+    color: white;
+    padding: 20px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    font-weight:bold;
+    z-index: 99;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    position: relative;
+}
+
+
+nav a:hover{
+    color: rgb(0, 0, 0);
+}
+
+.content {
+    display: none;
+    padding: 80px 20px 20px; 
+}
+
+#home {
+    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#home img
+{
+    height: calc(70vb - 150px);
+    position: relative;
+}
+.home-text{
+    background-color: rgb(38, 174, 243);
+    border: 20px;
+    padding: 50px;
+    border-radius: 20px;
+    color: white;
+
+}
+.hobbies{
+    text-align: center;
+    background-color: rgb(38, 174, 243);
+    color: white;
+}
+.hobbies img {
+    width: 150px;
+    height: 150px;
+    transition: transform 0.3s;
+    border-radius: 5px 5px 0 0;
+}
+
+.hobbies img:hover {
+    transform: scale(1.2);
+}
+
+.hobbies .cont{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.card {
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    transition: 0.3s;
+    width: fit-content;
+    overflow: hidden;
+    margin: 20px;
+    background: white;
+    color: rgb(38, 174, 243);
+
+}
+  
+.card:hover {
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+
+.container {
+    padding: 2px 16px;
+}
+
+
+@keyframes Img {
+    to {
+        width:0;
+        height:0;
+        overflow:hidden;
+    }
+}
+@-webkit-keyframes Img {
+    to {
+        width:0;
+        height:0;
+        visibility:hidden;
+    }
+}
+
+@keyframes TextArea {
+    to {
+        width:unset;
+        height:unset;
+        overflow:unset;
+    }
+}
+@-webkit-keyframes TextArea {
+    to {
+        width:unset;
+        height:unset;
+        visibility:unset;
+    }
+}
+
+.birthday:target .textarea-container {
+    -moz-animation: TextArea 0s ease-in 5s forwards;
+    -webkit-animation: TextArea 0s ease-in 5s forwards;
+    -o-animation: TextArea 0s ease-in 5s forwards;
+    animation: TextArea 0s ease-in 5s forwards;
+    -webkit-animation-fill-mode: forwards;
+    animation-fill-mode: forwards;
+    width:0;
+    height:0;
+    overflow:hidden;
+}
+
+.birthday:target .textarea-container textarea,.contact textarea{
+    display: block;
+    width: 300px;
+    height: 100px;
+}
+
+.birthday:target .textarea-container button,.contact button{
+    margin: 10px 10px 10px 0;
+    padding: 10px 20px;
+    outline: none;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.birthday:target img {
+    -moz-animation: Img 0s ease-in 5s forwards;
+    -webkit-animation: Img 0s ease-in 5s forwards;
+    -o-animation: Img 0s ease-in 5s forwards;
+    animation: Img 0s ease-in 5s forwards;
+    -webkit-animation-fill-mode: forwards;
+    animation-fill-mode: forwards;
+}
+
+.slider {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+.slides {
+    display: flex;
+    width: 400%;
+    animation: slide 12s infinite;
+}
+.slide {
+    width: 100%;
+    flex: 1 0 100%;
+    box-sizing: border-box;
+    position: relative;
+}
+.slide img {
+    display: block;
+    height: 100vb;
+}
+.caption {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: white;
+    font-size: 24px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+@keyframes slide {
+    0% { transform: translateX(0%); }
+    25% { transform: translateX(-100%); }
+    50% { transform: translateX(-200%); }
+    100% { transform: translateX(0%); }
+}
+
+.thank {
+    display: none;
+    text-align: center;
+    background-color: rgb(38, 174, 243);
+    color: white;
+}
+
+
+.contact-form {
+    display: none;
+    text-align: center;
+    background-color: rgb(38, 174, 243);
+    color: white;
+}
+
+.contact:target .contact-form {
+    display: block;
+    text-align: center;
+    background-color: rgb(38, 174, 243);
+    color: white;
+
+}
+
+.content:target {
+    display: block;
+    text-align: center;
+    background-color: rgb(38, 174, 243);
+    color: white;
+
+}
+textarea{
+    width: 100%;
+}
+input {
+    font-family: "Roboto", sans-serif;
+    outline: 0;
+    background: #f2f2f2;
+    width: 100%;
+    border: 0;
+    margin: 5px 0 15px;
+    padding: 15px;
+    box-sizing: border-box;
+    font-size: 14px;
+  }
+
+.contact img{
+    width: 50px;
+    cursor: pointer;
+}
+textarea{
+    width: 100% !important;
+}

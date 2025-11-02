@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> </title>
+</head>
+<body>
+    <script>
+        class Student {
+            constructor(name, university, faculty, finalGrade) {
+                this.name = name;
+                this.university = university;
+                this.faculty = faculty;
+                this.finalGrade = finalGrade;
+            }
+
+            printname(){
+                console.log(`Name: ${this.name}`);
+            }
+
+            printuni(){
+                console.log(`University: ${this.university}`);
+            }
+
+            printfaculty(){
+                console.log(`Faculty: ${this.faculty}`);
+            }
+
+            printgrade() {
+                console.log(`Final Grade: ${this.finalGrade}`);
+            }
+        }
+
+        const st = new Student('mohamed shaban', 'EJUST', 'Computer Science', 95);
+
+        st.printname();
+        st.printuni();
+        st.printfaculty();
+        st.printgrade();
+    </script>
+</body>
+</html>

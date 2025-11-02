@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+</head>
+<body style="
+display: flex;
+align-content: center;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+">
+  <div id="tipDisplay" ></div>
+  <button id="startTipInterval" style="
+  margin: 20px;
+  width: 20%;
+">Start Tip Interval</button>
+  <button id="displayAllTips" style="
+  margin: 20px;
+  width: 20%;
+">Display All Tips</button>
+
+  <script>
+    function* tips() {
+      const tips = [
+        'tip 1',
+        'tip 2',
+        'tip 3',
+        'tip 4',
+        'tip 5',
+        'tip 6',
+        'tip 7',
+        'tip 8',
+        'tip 9',
+        'tip 10'
+      ];
+      let index = 0;
+      while (true) {
+        yield tips[index];
+        index = (index + 1) % 10;
+      }
+    }
+
+    const alltips1 = tips();
+    const alltips2 = tips();
+
+    document.getElementById('displayAllTips').addEventListener('click', () => {
+      for (const tip of alltips1) {
+        console.log(tip);
+        if (tip === 'tip 10') break; 
+      }
+    });
+
+    document.getElementById('startTipInterval').addEventListener('click', () => {
+      setInterval(() => {
+        const { value } = alltips2.next();
+        document.getElementById('tipDisplay').innerText = value;
+      }, 3000);
+    });
+  </script>
+</body>
+</html>
